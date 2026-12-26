@@ -19,3 +19,6 @@ Trains a Doc2Vec (DBOW) model on four categories of 20 Newsgroups and finds near
 ```bash
 pip install -r requirements.txt
 python doc2vec_analysis.py
+
+Dataset Note
+Uses the 20 Newsgroups dataset (20news-19997.tar.gz from qwone.com/~jason/20Newsgroups/). The archive (~16.5 MB) is downloaded and extracted at runtime into data/ and is not stored in the repository.
